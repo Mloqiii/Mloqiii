@@ -13,6 +13,14 @@ I turn messy transactional and customer data into insights people can act on, an
 
 ## 🚀 Featured projects
 
+### [Customer Churn Prediction](https://github.com/Mloqiii/customer-churn-prediction) · [Live dashboard](https://mloqiii.github.io/customer-churn-prediction/)
+Which telecom customers are likely to leave, and who to contact first. Three models compared (ROC AUC 0.84) on 7,043 customers, with a retention campaign simulator.
+`Python` `scikit-learn` `pandas` `GitHub Actions`
+
+### [Bike Demand Forecasting](https://github.com/Mloqiii/bike-demand-forecasting) · [Live dashboard](https://mloqiii.github.io/bike-demand-forecasting/)
+Daily rental forecast tested on unseen later dates, with 32% lower error than a same-day-last-week baseline.
+`Python` `scikit-learn` `Time series` `GitHub Actions`
+
 ### [Retail Sales Analytics Pipeline](https://github.com/Mloqiii/retail-sales-analytics)
 Data cleaning and validation, SQL reporting, RFM customer segmentation and market basket analysis on synthetic retail data, with tests and CI.
 `Python` `pandas` `SQL` `mlxtend` `GitHub Actions`
