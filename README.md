@@ -13,6 +13,18 @@ I turn messy transactional and customer data into insights people can act on, an
 
 ## 🚀 Featured projects
 
+### [Malaysia Cost of Living Explorer](https://github.com/Mloqiii/malaysia-cost-of-living) · [Live dashboard](https://mloqiii.github.io/malaysia-cost-of-living/)
+Which states and types of spending are getting more expensive fastest, and whether household income kept up. Built on official DOSM data for 16 states, refreshed monthly, with a 12-month forecast tested on 131 past months.
+`Python` `pandas` `Time series` `OpenDOSM` `GitHub Actions`
+
+### [Credit Risk Scorecard](https://github.com/Mloqiii/credit-risk-scorecard) · [Live dashboard](https://mloqiii.github.io/credit-risk-scorecard/)
+Explainable five-question score for 30,000 card customers (ROC AUC 0.755, against 0.774 for a complex model), with a profit-based cut-off simulator and fairness checks.
+`Python` `scikit-learn` `pandas` `GitHub Actions`
+
+### [Hospital Readmission Risk](https://github.com/Mloqiii/hospital-readmission-risk) · [Live dashboard](https://mloqiii.github.io/hospital-readmission-risk/)
+Ranks discharged patients for follow-up calls. Calling the 20% at highest risk reaches 38% of those who return within 30 days, tested on 24,795 unseen hospital stays.
+`Python` `scikit-learn` `pandas` `GitHub Actions`
+
 ### [Customer Churn Prediction](https://github.com/Mloqiii/customer-churn-prediction) · [Live dashboard](https://mloqiii.github.io/customer-churn-prediction/)
 Which telecom customers are likely to leave, and who to contact first. Three models compared (ROC AUC 0.84) on 7,043 customers, with a retention campaign simulator.
 `Python` `scikit-learn` `pandas` `GitHub Actions`
