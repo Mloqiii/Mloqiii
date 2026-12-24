@@ -41,8 +41,8 @@ Daily rental forecast tested on unseen later dates, with 32% lower error than a 
 Data cleaning and validation, SQL reporting, RFM customer segmentation and market basket analysis on synthetic retail data. Pick products on the dashboard to see what sells with them.
 `Python` `pandas` `SQL` `mlxtend` `GitHub Actions`
 
-### [KongsiBill](https://github.com/Mloqiii/kongsibill)
-Bill-splitting app that gives each person a payment reference and reconciles incoming payments safely, using a simulated bank webhook.
+### [KongsiBill](https://github.com/Mloqiii/kongsibill) · [Live demo](https://mloqiii.github.io/kongsibill/)
+Bill-splitting app: split equally or by item, send friends one link, and match incoming payments safely using a simulated bank webhook. The live demo runs the front end in your browser; the full system runs with Docker.
 `Laravel` `Vue` `PostgreSQL` `Redis` `Docker` `Kubernetes`
 
 ### Ko-UKM Cooperative Store E-Commerce Platform · *Final Year Project, sole developer*
