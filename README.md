@@ -37,8 +37,8 @@ Which telecom customers are likely to leave, and who to contact first. Three mod
 Daily rental forecast tested on unseen later dates, with 32% lower error than a same-day-last-week baseline.
 `Python` `scikit-learn` `Time series` `GitHub Actions`
 
-### [Retail Sales Analytics Pipeline](https://github.com/Mloqiii/retail-sales-analytics)
-Data cleaning and validation, SQL reporting, RFM customer segmentation and market basket analysis on synthetic retail data, with tests and CI.
+### [Retail Sales Analytics Pipeline](https://github.com/Mloqiii/retail-sales-analytics) · [Live dashboard](https://mloqiii.github.io/retail-sales-analytics/)
+Data cleaning and validation, SQL reporting, RFM customer segmentation and market basket analysis on synthetic retail data. Pick products on the dashboard to see what sells with them.
 `Python` `pandas` `SQL` `mlxtend` `GitHub Actions`
 
 ### [KongsiBill](https://github.com/Mloqiii/kongsibill)
