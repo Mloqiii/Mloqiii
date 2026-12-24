@@ -13,6 +13,10 @@ I turn messy transactional and customer data into insights people can act on, an
 
 ## 🚀 Featured projects
 
+### [Rapi](https://github.com/Mloqiii/rapi) · [Live app](https://mloqiii.github.io/rapi/)
+Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
+`JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
+
 ### [Malaysia Cost of Living Explorer](https://github.com/Mloqiii/malaysia-cost-of-living) · [Live dashboard](https://mloqiii.github.io/malaysia-cost-of-living/)
 Which states and types of spending are getting more expensive fastest, and whether household income kept up. Built on official DOSM data for 16 states, refreshed monthly, with a 12-month forecast tested on 131 past months.
 `Python` `pandas` `Time series` `OpenDOSM` `GitHub Actions`
