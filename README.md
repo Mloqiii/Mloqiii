@@ -17,6 +17,10 @@ I turn messy transactional and customer data into insights people can act on, an
 Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
 `JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
 
+### [Kampung Kode](https://github.com/Mloqiii/kampung-kode) · [Play it](https://mloqiii.github.io/kampung-kode/) · [Trailer](https://mloqiii.github.io/kampung-kode/trailer.mp4)
+A pixel life game that teaches SQL, Python, Git, Linux and six more coding skills. Players solve 134 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town.
+`JavaScript` `Canvas` `SQLite` `Pyodide` `Vite` `GitHub Actions`
+
 ### [Malaysia Cost of Living Explorer](https://github.com/Mloqiii/malaysia-cost-of-living) · [Live dashboard](https://mloqiii.github.io/malaysia-cost-of-living/)
 Which states and types of spending are getting more expensive fastest, and whether household income kept up. Built on official DOSM data for 16 states, refreshed monthly, with a 12-month forecast tested on 131 past months.
 `Python` `pandas` `Time series` `OpenDOSM` `GitHub Actions`
