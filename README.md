@@ -13,6 +13,10 @@ I turn messy transactional and customer data into insights people can act on, an
 
 ## 🚀 Featured projects
 
+### [Sales Performance Report](https://github.com/Mloqiii/sales-performance-report) · [Dashboard file](https://github.com/Mloqiii/sales-performance-report/raw/main/output/sales_dashboard.pbix)
+Power BI dashboard and Excel report on 1 million rows of real orders from a UK online gift shop, cleaned and modelled in SQL Server. Shows that all the growth came from outside the UK, and lists 351 regular customers to win back.
+`SQL Server` `Power BI` `Excel` `Python` `Seaborn` `Docker`
+
 ### [Rapi](https://github.com/Mloqiii/rapi) · [Live app](https://mloqiii.github.io/rapi/)
 Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
 `JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
