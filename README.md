@@ -49,7 +49,7 @@ Data cleaning and validation, SQL reporting, RFM customer segmentation and marke
 Bill-splitting app: split equally or by item, send friends one link, and match incoming payments safely using a simulated bank webhook. The live demo runs the front end in your browser; the full system runs with Docker.
 `Laravel` `Vue` `PostgreSQL` `Redis` `Docker` `Kubernetes`
 
-### Ko-UKM Cooperative Store E-Commerce Platform · *Final Year Project, sole developer*
+### [Ko-UKM Cooperative Store E-Commerce Platform](https://github.com/Mloqiii/ko-ukm-store) · *Final Year Project, sole developer*
 Full-stack store for a university cooperative, with customer and admin modules and a ToyyibPay FPX sandbox gateway. 9 core modules, 25 structured test cases, 100% pass rate.
 `PHP` `MySQL` `Bootstrap 5` `JavaScript`
 
