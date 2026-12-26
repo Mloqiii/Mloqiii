@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Luqman 👋
+# Hi, I'm Muhammad Luqman 
 
 ### Data Analyst · Computer Science (Honours) undergraduate at UKM
 
