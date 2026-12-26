@@ -7,11 +7,11 @@ I turn messy transactional and customer data into insights people can act on, an
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-luqman--rose-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luqman-rose)
 [![Email](https://img.shields.io/badge/Email-mluqmanrkh%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mluqmanrkh@gmail.com)
 
-📍 Kajang, Selangor, Malaysia
+ Kajang, Selangor, Malaysia
 
 ---
 
-## 🚀 Featured projects
+##  Featured projects
 
 ### [Sales Performance Report](https://github.com/Mloqiii/sales-performance-report) · [Dashboard file](https://github.com/Mloqiii/sales-performance-report/raw/main/output/sales_dashboard.pbix)
 Power BI dashboard and Excel report on 1 million rows of real orders from a UK online gift shop, cleaned and modelled in SQL Server. Shows that all the growth came from outside the UK, and lists 351 regular customers to win back.
@@ -71,7 +71,7 @@ Full-stack store for a university cooperative, with customer and admin modules a
 
 ---
 
-## 🛠️ Toolbox
+##  Toolbox
 
 **Data:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
 
@@ -81,15 +81,15 @@ Full-stack store for a university cooperative, with customer and admin modules a
 
 ---
 
-## 🎓 Education & certifications
+##  Education & certifications
 
 - **Bachelor of Computer Science with Honours**, Universiti Kebangsaan Malaysia (2024 to present)
 - **Diploma in Computer Science**, Universiti Islam Selangor (2021 to 2024), CGPA 3.60
 - **CCNA: Switching, Routing, and Wireless Essentials**, Cisco Networking Academy (2025)
 - **Data Science & Analytics**, HP LIFE (2026)
 
-## 💼 Experience
+##  Experience
 
 **Data Analyst Intern**, Manaseek Haji: cleaned and validated customer and operational data to support reporting.
 
-🌏 Malay (native) · English (professional, MUET Band 4)
+ Malay (native) · English (professional, MUET Band 4)
