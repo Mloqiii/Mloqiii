@@ -21,6 +21,10 @@ Power BI dashboard and Excel report on 1 million rows of real orders from a UK o
 A sky map of asteroids about to pass Earth, updated daily from NASA data. Analysis of 21,000 close passes since 2000 shows that we now find about eight times more asteroids passing closer than the Moon than in 2006–2010, but photograph only 41% of them at least a day before.
 `Python` `SQL` `SQLite` `NASA API` `JavaScript` `GitHub Actions`
 
+### [Tunggu Dulu](https://github.com/Mloqiii/tunggu-dulu) · [Try it](https://mloqiii.github.io/tunggu-dulu/)
+Paste a suspicious message to see the signs of a scam and what to do next, in Malay or English. Made for parents and older people. Checks 27 warning signs on the device, so messages are never uploaded, and gave no strong false warnings on 860 real chats.
+`JavaScript` `Text analysis` `Privacy` `Accessibility` `GitHub Actions`
+
 ### [Rapi](https://github.com/Mloqiii/rapi) · [Live app](https://mloqiii.github.io/rapi/)
 Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
 `JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
