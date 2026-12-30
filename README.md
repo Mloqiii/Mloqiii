@@ -17,6 +17,10 @@ I turn messy transactional and customer data into insights people can act on, an
 Power BI dashboard and Excel report on 1 million rows of real orders from a UK online gift shop, cleaned and modelled in SQL Server. Shows that all the growth came from outside the UK, and lists 351 regular customers to win back.
 `SQL Server` `Power BI` `Excel` `Python` `Seaborn` `Docker`
 
+### [Campaign Targeting](https://github.com/Mloqiii/campaign-targeting) · [Live dashboard](https://mloqiii.github.io/campaign-targeting/)
+Which customers does an email really bring in? Analysis of a randomised test on 64,000 shoppers found a simple rule that sends 45% fewer emails and keeps about 89% of the extra visits. Two machine learning models did no better, so the rule is what I recommend.
+`Python` `scikit-learn` `pandas` `A/B testing` `Uplift modelling` `GitHub Actions`
+
 ### [Asteroid Watch](https://github.com/Mloqiii/asteroid-watch) · [Live dashboard](https://mloqiii.github.io/asteroid-watch/)
 A sky map of asteroids about to pass Earth, updated daily from NASA data. Analysis of 21,000 close passes since 2000 shows that we now find about eight times more asteroids passing closer than the Moon than in 2006–2010, but photograph only 41% of them at least a day before.
 `Python` `SQL` `SQLite` `NASA API` `JavaScript` `GitHub Actions`
