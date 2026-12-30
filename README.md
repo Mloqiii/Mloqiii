@@ -33,7 +33,7 @@ Paste a suspicious message to see the signs of a scam and what to do next, in Ma
 Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
 `JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
 
-### [DataCorp](https://github.com/Mloqiii/datacorp) · [Play it](https://mloqiii.github.io/datacorp/)
+### [DataCorp](https://github.com/Mloqiii/datacorp) · [Play it](https://mloqiii.github.io/datacorp/) · [Trailer](https://mloqiii.github.io/datacorp/trailer.mp4)
 An office game that teaches Excel and SQL. Players start as an intern at an online shop and solve 83 business problems with a working spreadsheet (65 functions, pivot tables, charts) and a real SQL database. Nobody says which tool to use.
 `JavaScript` `SQL` `SQLite` `Excel` `Vite` `GitHub Actions`
 
