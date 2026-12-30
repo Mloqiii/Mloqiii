@@ -33,6 +33,10 @@ Paste a suspicious message to see the signs of a scam and what to do next, in Ma
 Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, a plain-English summary and a prioritised business plan. Handles CSV files of up to 1 million rows entirely in the browser, so no data is uploaded.
 `JavaScript` `Data cleaning` `Web Workers` `Vite` `GitHub Actions`
 
+### [DataCorp](https://github.com/Mloqiii/datacorp) · [Play it](https://mloqiii.github.io/datacorp/)
+An office game that teaches Excel and SQL. Players start as an intern at an online shop and solve 83 business problems with a working spreadsheet (65 functions, pivot tables, charts) and a real SQL database. Nobody says which tool to use.
+`JavaScript` `SQL` `SQLite` `Excel` `Vite` `GitHub Actions`
+
 ### [Kampung Kode](https://github.com/Mloqiii/kampung-kode) · [Play it](https://mloqiii.github.io/kampung-kode/) · [Trailer](https://mloqiii.github.io/kampung-kode/trailer.mp4)
 A pixel life game that teaches SQL, Python, Git, Linux and six more coding skills. Players solve 134 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town.
 `JavaScript` `Canvas` `SQLite` `Pyodide` `Vite` `GitHub Actions`
