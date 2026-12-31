@@ -37,7 +37,7 @@ Drop in a messy CSV or Excel file and get clean data, an interactive dashboard, 
 An office game that teaches Excel and SQL. Players start as an intern at an online shop and solve 83 business problems with a working spreadsheet (65 functions, pivot tables, charts) and a real SQL database. Nobody says which tool to use.
 `JavaScript` `SQL` `SQLite` `Excel` `Vite` `GitHub Actions`
 
-### [Kampung Kode](https://github.com/Mloqiii/kampung-kode) · [Play it](https://mloqiii.github.io/kampung-kode/) · [Trailer](https://mloqiii.github.io/kampung-kode/trailer.mp4)
+### [Kampung Kode](https://github.com/Mloqiii/kampung-kode) · [Play it](https://kampungkode.pages.dev/) · [Trailer](https://kampungkode.pages.dev/trailer.mp4)
 A pixel life game that teaches SQL, Python, Git, Linux and six more coding skills. Players solve 134 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town.
 `JavaScript` `Canvas` `SQLite` `Pyodide` `Vite` `GitHub Actions`
 
