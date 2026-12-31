@@ -38,7 +38,7 @@ An office game that teaches Excel and SQL. Players start as an intern at an onli
 `JavaScript` `SQL` `SQLite` `Excel` `Vite` `GitHub Actions`
 
 ### [Kampung Kode](https://github.com/Mloqiii/kampung-kode) · [Play it](https://kampungkode.pages.dev/) · [Trailer](https://kampungkode.pages.dev/trailer.mp4)
-A pixel life game that teaches SQL, Python, Git, Linux and six more coding skills. Players solve 134 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town.
+A pixel life game that teaches SQL, Python, Java, Git, Linux and six more coding skills. Players solve 146 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town.
 `JavaScript` `Canvas` `SQLite` `Pyodide` `Vite` `GitHub Actions`
 
 ### [Malaysia Cost of Living Explorer](https://github.com/Mloqiii/malaysia-cost-of-living) · [Live dashboard](https://mloqiii.github.io/malaysia-cost-of-living/)
