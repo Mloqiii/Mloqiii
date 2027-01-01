@@ -38,7 +38,7 @@ An office game that teaches Excel and SQL. Players start as an intern at an onli
 `JavaScript` `SQL` `SQLite` `Excel` `Vite` `GitHub Actions`
 
 ### [Wau Code](https://github.com/Mloqiii/wau-code) · [Play it](https://waucode.pages.dev/) · [Trailer](https://waucode.pages.dev/trailer.mp4)
-A pixel life game that teaches SQL, Python, Java, Git, Linux and six more coding skills. Players solve 146 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town. Friends can join the same town with a code, walk around together, show off with 20 emotes and compete in live coding duels, from 1v1 up to 1v1v1v1, while others watch.
+A pixel life game that teaches SQL, Python, Java, Git, Linux and six more coding skills. Players solve 168 jobs by typing real code, which is checked in the browser, and spend their pay on life in a small Malaysian town. In the second town, Bandar Data, they work as data analysts. Friends can build a project together live, fight a boss as a team, duel from 1v1 up to 1v1v1v1, and compete in a weekly tournament.
 `JavaScript` `Canvas` `SQLite` `Pyodide` `Vite` `Cloudflare Workers` `WebSockets` `GitHub Actions`
 
 ### [Malaysia Cost of Living Explorer](https://github.com/Mloqiii/malaysia-cost-of-living) · [Live dashboard](https://mloqiii.github.io/malaysia-cost-of-living/)
